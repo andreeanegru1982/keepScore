@@ -1,0 +1,80 @@
+.scoreBoard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: transparent;
+    border-radius: 9px;
+    width: auto;
+    background-color: rgb(240, 240, 235);
+    padding: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.addPlayer {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    border-bottom: 1px solid grey;
+    padding: 20px;
+
+}
+
+.addPlayer input {
+    border: 1px solid grey;
+    border-radius: 5px;
+    height: 1.5rem;
+}
+
+.btn {
+    border: 1px solig grey;
+    border-radius: 5px;
+    cursor: pointer;
+    width: auto;
+    background-color: rgb(193, 197, 197);
+    padding: 5px 10px;
+    transition: background-color 0.2s;
+}
+
+.btn:hover {
+    background-color: rgb(170, 175, 175);
+}
+
+.playerList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    align-items: stretch;
+}
+
+.playerCard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: transparent;
+    border-radius: 9px;
+    background-color: white;
+    padding: 20px;
+    margin-top: 30px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+    min-width: 180px;
+    max-width: 200px;
+    width: 200px;
+}
+
+.points {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.points input {
+    border: 1px solid grey;
+    border-radius: 5px;
+    width: 90px;
+    height: 1.3rem;
+}

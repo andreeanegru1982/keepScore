@@ -1,0 +1,38 @@
+.siteNav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background-color: var(--bg-dark);
+
+  & a {
+    color: var(--text-inverted);
+    text-decoration: none;
+    padding: 1rem;
+
+    &.active,
+    &:hover {
+      text-decoration: underline;
+      color: rgb(181, 174, 166);
+    }
+  }
+}
+
+.logo {
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  padding: 1rem;
+
+  & a {
+
+      color: rgb(189, 158, 111) !important;
+  }
+}
+
+.mainMenu {
+  display: flex;
+  flex-grow: 1;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 1.2rem;
+}
